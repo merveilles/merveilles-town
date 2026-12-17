@@ -13,7 +13,7 @@ module Mastodon
     end
 
     def patch
-      11
+      15
     end
 
     def default_prerelease
@@ -29,7 +29,7 @@ module Mastodon
     end
 
     def hometown_version
-      'hometown-1.3.1'
+      'hometown-1.3.2'
     end
 
     def to_a
